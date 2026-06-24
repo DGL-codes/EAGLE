@@ -1,0 +1,26 @@
+{
+  "variant": "BERT4ETH + EAGLE",
+  "seed_list": [42, 123, 456],
+  "pretrain": {
+    "num_epochs": 40,
+    "selected_epoch": 40,
+    "train_batch_size": 512,
+    "max_seq_length": 100,
+    "mask_strategy": "bert",
+    "masked_lm_prob": 0.4,
+    "hidden_size": 64,
+    "num_hidden_layers": 8,
+    "num_attention_heads": 2,
+    "optimizer": "Adam",
+    "learning_rate": 0.0001,
+    "graphsage_init": "outputs/graphsage_embeddings_eagle_core.pt"
+  },
+  "finetune": {
+    "num_epochs": 2,
+    "address_aggregation": "max"
+  },
+  "protocol": {
+    "split": "splits/phish_protocol_v1_locked.json",
+    "cache_seed": 0
+  }
+}

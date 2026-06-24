@@ -1,0 +1,36 @@
+# Local data and generated artifacts
+data/
+outputs/
+checkpoints/
+ckpt*/
+cache/
+logs/
+log/
+results/
+result/
+third_party/
+
+# Large experiment artifacts
+*.pt
+*.pth
+*.pkl
+*.npz
+*.npy
+*.tfrecord
+*.ckpt*
+*.zip
+*.tar
+*.tar.gz
+
+# Python and editor noise
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+
+# Shell/runtime noise
+*.log
+*.out
+*.err
+*.pid

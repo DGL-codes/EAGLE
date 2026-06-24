@@ -1,0 +1,6 @@
+numpy
+torch
+torch-geometric
+
+# Optional for TensorFlow-based BERT4ETH/ZipZap adapters:
+# install a TensorFlow version compatible with the target backbone runtime.

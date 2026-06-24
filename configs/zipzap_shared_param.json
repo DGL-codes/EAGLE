@@ -1,0 +1,36 @@
+{
+  "variant": "ZipZap + EAGLE",
+  "repeat_train_seed": 42,
+  "repeat_ids": [1, 2, 3, 4, 5],
+  "pretrain": {
+    "encoder_layout": "shared",
+    "embedding_layout": "frequency_aware",
+    "max_seq_length": 29,
+    "masked_lm_prob": 0.8,
+    "dupe_factor": 10,
+    "epochs": 5,
+    "train_batch_size": 256,
+    "learning_rate": 0.0001,
+    "save_checkpoints_steps": 8000,
+    "selected_step": 64000,
+    "neg_strategy": "zip",
+    "neg_sample_num": 5000,
+    "graph_init_mode": "eagle_core"
+  },
+  "graphsage": {
+    "device": "cuda",
+    "epochs": 200,
+    "steps_per_epoch": 10,
+    "anchor_batch_size": 8192,
+    "seed": 42,
+    "deterministic_training": false
+  },
+  "finetune": {
+    "max_seq_length": 100,
+    "epochs": 1,
+    "batch_size": 256,
+    "learning_rate": 0.0003,
+    "classifier_hidden_size": 128,
+    "address_aggregation": "max"
+  }
+}

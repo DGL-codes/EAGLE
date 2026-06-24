@@ -1,0 +1,36 @@
+{
+  "bizdate": "eagle_core",
+  "entity_clustering": {
+    "data_dir": "data",
+    "resource_dir": "data",
+    "output_dir": "outputs",
+    "erc20": false
+  },
+  "transaction_graph": {
+    "data_dir": "data",
+    "resource_dir": "data",
+    "entity_mapping_path": "outputs/entity_mapping.pkl",
+    "exchange_mapping_path": "outputs/exchange_mapping.pkl",
+    "output_path": "outputs/transaction_graph_eagle_core.pt",
+    "erc20": false,
+    "node_feature_dim": 16
+  },
+  "graphsage": {
+    "graph_path": "outputs/transaction_graph_eagle_core.pt",
+    "output_model_path": "outputs/graphsage_model_eagle_core.pth",
+    "output_embeddings_path": "outputs/graphsage_embeddings_eagle_core.pt",
+    "device": "cuda",
+    "hidden_dim": 64,
+    "out_dim": 64,
+    "dropout": 0.3,
+    "temperature": 0.07,
+    "lr": 0.001,
+    "weight_decay": 0.00001,
+    "epochs": 200,
+    "steps_per_epoch": 10,
+    "anchor_batch_size": 8192,
+    "patience": 15,
+    "eval_every": 5,
+    "seed": 42
+  }
+}

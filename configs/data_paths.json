@@ -1,0 +1,20 @@
+{
+  "data_dir": "data",
+  "required_files": [
+    "data/phisher_account.txt",
+    "data/dean_all_ens_pairs.csv",
+    "data/hot_wallet.csv",
+    "data/accounts/*.csv"
+  ],
+  "transaction_csv_prefixes": [
+    "normal_eoa_transaction_out_slice_1000K",
+    "normal_eoa_transaction_in_slice_1000K",
+    "phisher_transaction_out",
+    "phisher_transaction_in",
+    "dean_trans_out_new",
+    "dean_trans_in_new",
+    "tornado_trans_out_removed",
+    "tornado_trans_in_removed"
+  ],
+  "notes": "Prepare files with the schema described in docs/DATA.md. Dataset access follows the original backbone instructions."
+}

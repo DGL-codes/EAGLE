@@ -1,0 +1,30 @@
+{
+  "variant": "IGT4ETH + EAGLE",
+  "seed": 42,
+  "pretrain": {
+    "num_epochs": 30,
+    "selected_epoch": 30,
+    "train_batch_size": 64,
+    "gradient_accumulation_steps": 2,
+    "effective_batch_size": 128,
+    "eval_batch_size": 256,
+    "max_seq_length": 100,
+    "hidden_size": 64,
+    "num_hidden_layers": 8,
+    "num_attention_heads": 8,
+    "graphsage_init": "outputs/graphsage_embeddings_eagle_core.pt",
+    "graphsage_init_scale": 1.0,
+    "graphsage_init_min_coverage": 500000
+  },
+  "finetune": {
+    "num_epochs": 5,
+    "train_batch_size": 64,
+    "gradient_accumulation_steps": 2,
+    "learning_rate": 0.0003,
+    "classifier_hidden_dim": 256
+  },
+  "evaluation": {
+    "postprocess": "cn",
+    "cn_alpha": 0.1
+  }
+}
