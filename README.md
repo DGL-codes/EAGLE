@@ -58,6 +58,33 @@ outputs/graphsage_model_eagle_core.pth
 outputs/graphsage_embeddings_eagle_core.pt
 ```
 
+### Precomputed Artifacts
+
+If you only need to reproduce the backbone initialization without rebuilding the
+EAGLE graph artifacts, download `eagle_core_artifacts.tar` from Google Drive:
+
+```text
+https://drive.google.com/file/d/1qdl3Jtd-yqqB3KlKLFS15XJAa_fislS-/view?usp=sharing
+```
+
+Extract the archive and place the `outputs/` directory under the EAGLE project
+root:
+
+```bash
+tar -xf eagle_core_artifacts.tar
+cp -r eagle_core_for_google_drive_20260628/outputs ./
+```
+
+After extraction, the project should contain:
+
+```text
+outputs/entity_mapping.pkl
+outputs/exchange_mapping.pkl
+outputs/transaction_graph_eagle_core.pt
+outputs/graphsage_model_eagle_core.pth
+outputs/graphsage_embeddings_eagle_core.pt
+```
+
 The default GraphSAGE hyperparameters follow the paper runs: hidden size 64,
 output size 64, dropout 0.3, temperature 0.07, learning rate 1e-3, weight decay
 1e-5, 200 epochs, 10 steps per epoch, anchor batch size 8192, patience 15, seed
